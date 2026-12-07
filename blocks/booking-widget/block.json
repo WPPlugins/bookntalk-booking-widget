@@ -1,0 +1,63 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "bookntalk/booking-widget",
+	"version": "1.0.0",
+	"title": "BooknTalk Booking",
+	"category": "widgets",
+	"icon": "calendar-alt",
+	"description": "Let visitors book one of your BooknTalk events: inline, as a floating button, or as a button that opens a popup.",
+	"keywords": [
+		"booking",
+		"calendar",
+		"appointment",
+		"schedule",
+		"bookntalk"
+	],
+	"textdomain": "bookntalk-booking-widget",
+	"attributes": {
+		"event": {
+			"type": "string",
+			"default": ""
+		},
+		"type": {
+			"type": "string",
+			"enum": [
+				"inline",
+				"floating",
+				"popup"
+			],
+			"default": "inline"
+		},
+		"size": {
+			"type": "string",
+			"enum": [
+				"standard",
+				"compact"
+			],
+			"default": "standard"
+		},
+		"label": {
+			"type": "string",
+			"default": ""
+		},
+		"color": {
+			"type": "string",
+			"default": ""
+		},
+		"branding": {
+			"type": "string",
+			"enum": [
+				"",
+				"on",
+				"off"
+			],
+			"default": ""
+		}
+	},
+	"supports": {
+		"html": false
+	},
+	"editorScript": "file:./index.js",
+	"editorStyle": "file:./editor.css"
+}
